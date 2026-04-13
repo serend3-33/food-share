@@ -1,0 +1,9 @@
+[dotenv@17.2.3] injecting env (5) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+Database connection authenticated.
+--- Starting Recipe Crawler ---
+Fetching public open API data (TheMealDB)...
+Fetched 15 public recipes.
+ [~] Skipped existing: Flan (自动抓取)
+ [~] Skipped existing: Cacik (自动抓取)
+
+❌ Error during seeding process: notNull Violation: RecipeIngredient.quantity cannot be null [ 'RecipeIngredient.quantity cannot be null' ]
